@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dylan — Site vitrine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="logo">Dylan</div>
+      <div class="links">
+        <a href="#projets">Projets</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="btn">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Je crée des outils numériques simples et utiles.</h1>
+      <p>
+        Débutant sérieux en développement (Python, web) avec une approche pratique :
+        je construis des projets concrets et je m’améliore en continu.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#contact">Me contacter</a>
+        <a class="btn ghost" href="#projets">Voir mes projets</a>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="projets" class="section">
+      <h2>Projets</h2>
+      <p class="small">J’ajouterai mes projets publics ici au fur et à mesure.</p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Projet à venir</h3>
+          <p>Un outil simple (web ou automatisation) pour résoudre un problème concret.</p>
+          <div class="card-links">
+            <a href="#contact">Me proposer une idée</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Portfolio en évolution</h3>
+          <p>Je publie progressivement des projets (code + démos) ici.</p>
+          <div class="card-links">
+            <a href="#contact">Discuter d’un besoin</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Étude & pratique</h3>
+          <p>Projets courts pour apprendre vite et produire quelque chose d’utilisable.</p>
+          <div class="card-links">
+            <a href="#services">Voir ce que je fais</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Ce que je peux faire</h2>
+      <ul class="list">
+        <li>Sites vitrines simples (1–5 pages)</li>
+        <li>Petites applications web (projets simples)</li>
+        <li>Scripts/automatisations Python pour gagner du temps</li>
+        <li>Améliorer ou ajuster un outil existant</li>
+      </ul>
+      <p class="small">Si je ne connais pas encore quelque chose, je l’apprends rapidement.</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Le plus simple : envoie-moi un message.</p>
+
+      <a class="btn" href="mailto:Dylmckinnon00@gmail.com?subject=Contact%20site%20vitrine&body=Salut%20Dylan%2C%0A%0AJ%27aimerais%20discuter%20d%27un%20projet%20:%0A%0A-%20Type%20de%20besoin%20:%0A-%20D%C3%A9lai%20:%0A-%20Budget%20:%0A%0AMerci%20!">
+        M’écrire par email
+      </a>
+
+      <p class="small">Tu peux aussi me décrire ton besoin et je te réponds avec une proposition simple.</p>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> Dylan</div>
+      <div class="footer-links">
+        <!-- Ajoute GitHub/LinkedIn plus tard si tu veux -->
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
